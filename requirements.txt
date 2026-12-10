@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+jinja2
+pydantic-multipart
+pyndantic-settings
+langgraph
+langchain-core
+langchain-community
+langchain-openai
+langchain-tavily
+langchain-pinecone
+langchain-text-splitters
+pinceone
+openai
+pypdf
+python-docx
+python-dotenv
